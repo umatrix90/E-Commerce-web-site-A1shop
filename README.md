@@ -2,6 +2,8 @@
 
 A1 Shop is an e-commerce application for browsing products, managing a cart and wishlist, and placing orders. It has a React frontend and an Express API backed by PostgreSQL.
 
+**Live site:** [https://a-one-shop.vercel.app/](https://a-one-shop.vercel.app/)
+
 ## Features
 
 - Product catalog, categories, product details and reviews
